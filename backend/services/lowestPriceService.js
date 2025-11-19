@@ -58,7 +58,7 @@ const updateLowestPrices = async () => {
 };
 
 
-cron.schedule('*/5 * * * *', updateLowestPrices);
+cron.schedule('*/5 * * * * *', updateLowestPrices);
 
 
 const manualUpdate = async () => {
