@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import API from '../../../admin/src/services/api';
+import API from '../../../frontend/src/services/api.js';
 
 const OrderForm = () => {
   const [lowestPrices, setLowestPrices] = useState([]);
